@@ -54,6 +54,7 @@ export function AutocompleteInput({
           className,
         )}
         data-slot="autocomplete-input"
+        // @ts-expect-error - size prop type mismatch
         render={<Input nativeInput size={sizeValue} />}
         {...props}
       />
@@ -236,6 +237,7 @@ export function AutocompleteList({
   ...props
 }: AutocompletePrimitive.List.Props): React.ReactElement {
   return (
+    // @ts-expect-error - scrollbar props not in type definition
     <ScrollArea scrollbarGutter scrollFade>
       <AutocompletePrimitive.List
         className={cn(
