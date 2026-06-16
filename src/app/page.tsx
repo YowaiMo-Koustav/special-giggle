@@ -93,23 +93,6 @@ export default function Home() {
           </p>
         </div>
 
-        <div className="flex flex-row gap-4">
-          <Button variant="default">Shadcn Button</Button>
-          
-          <Sheet>
-            <SheetTrigger>
-              Open Sheet
-            </SheetTrigger>
-            <SheetContent>
-              <SheetHeader>
-                <SheetTitle>Shadcn Sheet</SheetTitle>
-                <SheetDescription>
-                  This is a sheet component imported from the UI library.
-                </SheetDescription>
-              </SheetHeader>
-            </SheetContent>
-          </Sheet>
-        </div>
       </main>
     </div>
   );
